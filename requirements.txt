@@ -1,0 +1,35 @@
+﻿# Core AI & ML (Your current working versions)
+tensorflow==2.20.0
+scikit-learn==1.5.2
+joblib==1.4.2
+pandas==2.2.3
+numpy==2.1.1
+
+# Web Framework & Server (Your current versions)
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+flask==3.0.3
+
+# Utilities & Data Handling (Your current versions)
+matplotlib==3.9.4
+requests==2.32.3
+python-multipart==0.0.12
+pydantic==2.9.2
+
+# --- NEW PACKAGES FOR ENHANCEMENTS ---
+# 1. Database & ORM (For Improvement #1)
+sqlalchemy==2.0.44
+databases[aiosqlite]>=0.8.0
+
+# 2. Explainable AI - XAI (For Improvement #2)
+shap==0.45.1
+
+# 3. Adversarial Testing (For Improvement #4)
+foolbox>=3.3.0,<3.4.0
+adversarial-robustness-toolbox
+
+# 4. Utilities for New Features
+python-dotenv==1.0.0
+httpx==0.26.0
+
+alembic==1.13.1

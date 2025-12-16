@@ -1,0 +1,30 @@
+### Start real-time detection
+POST http://127.0.0.1:5000/api/detection/control
+Content-Type: application/json
+
+{
+  "action": "start"
+}
+
+### Check detection status
+GET http://127.0.0.1:5000/api/detection/control
+
+### Stop real-time detection
+POST http://127.0.0.1:5000/api/detection/control
+Content-Type: application/json
+
+{
+  "action": "stop"
+}
+
+### Test with real aircraft (one-time detection)
+GET http://127.0.0.1:5000/api/detection/test_real
+
+### Check database contents
+GET http://127.0.0.1:5000/api/debug/database
+
+### Get real aircraft data with auto-detection
+GET http://127.0.0.1:5000/api/opensky/aircraft?auto_detect=true
+
+### Get dashboard stats
+GET http://127.0.0.1:5000/api/dashboard/stats

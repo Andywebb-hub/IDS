@@ -1,0 +1,41 @@
+{
+  "report_date": "2025-12-12T00:28:01.340619",
+  "system_version": "2.0.0",
+  "evaluation_date": "2025-12-12",
+  "model_evaluation": [
+    {
+      "Model": "Isolation Forest",
+      "Accuracy": 0.9057333802321492,
+      "Precision": 0.0684931506849315,
+      "Recall": 0.0704225352112676,
+      "F1_Score": 0.0694444444444444,
+      "ROC_AUC": 0.5109166662321206
+    }
+  ],
+  "detection_statistics": {
+    "total_detections": 1,
+    "anomalies_detected": 1,
+    "average_anomaly_score": 0.6906014204025268,
+    "anomaly_rate": 100.0,
+    "first_detection": "2025-12-11 21:11:05.914710",
+    "last_detection": "2025-12-11 21:11:05.914710"
+  },
+  "model_usage": [
+    {
+      "model": "ensemble",
+      "detections": 1,
+      "average_score": 0.6906014204025268,
+      "anomalies": 1
+    }
+  ],
+  "visualizations": [
+    "thesis_model_comparison.png"
+  ],
+  "ensemble_performance": {
+    "f1_score": 0.6613,
+    "estimated_accuracy": 0.6746,
+    "models_combined": [
+      "Isolation Forest"
+    ]
+  }
+}

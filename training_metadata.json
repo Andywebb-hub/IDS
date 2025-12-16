@@ -1,0 +1,14 @@
+{
+  "training_date": "2025-12-12T00:27:19.378211",
+  "data_file": "processed_flight_data.csv",
+  "models_trained": [
+    "isolation_forest_model.pkl",
+    "lstm_model.keras",
+    "transformer_model.keras"
+  ],
+  "next_steps": [
+    "Run evaluate_models.py to get performance metrics",
+    "Start main.py to launch the detection server",
+    "Start dashboard.py for visualization"
+  ]
+}
